@@ -14,5 +14,3 @@ def move_zero(arr):
 
 arr = [1, 0, 2, 0, 4]
 print(move_zero(arr))
-
-# Output: [1, 2, 4, 0, 0]
