@@ -5,9 +5,7 @@ def rev(arr):
 
     while left < right:
         if arr[left] < arr[right]:
-            tmp = arr[left]
-            arr[left] = arr[right]
-            arr[right] = tmp
+            arr[left],arr[right] = arr[right],arr[left]
 
             left += 1
             right -= 1
